@@ -11,6 +11,5 @@ Dosyalar [Releases](../../releases/latest) bölümünde:
 |---|---|
 | Android | `SuperboxTakip.apk` |
 | Windows 10/11 | `SuperboxTakip-Windows.zip` (ayıkla, `superbox_takip.exe`'yi çalıştır) |
-| macOS | Yakında |
 
 Bu depo yalnızca kurulum dosyalarını barındırır; kaynak kodu içermez.
