@@ -1,7 +1,7 @@
 # Superbox Takip — İndirme
 
-Evdeki Superbox internetini kimin ne kadar kullandığını, herkesin tüm cihazlarından takip eden uygulama.
-Google hesabıyla giriş yapılır, oda koduyla katılınır.
+Evdeki Superbox internetini hangi cihazın ve kimin ne kadar kullandığını doğrudan modemden okuyan uygulama.
+Hesap gerekmez; modem şifresiyle açılır.
 
 **İndirme sayfası:** https://superbox-takip-ml1d3.web.app
 
